@@ -34,7 +34,6 @@
       --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-heading: 'Barlow Condensed', 'Montserrat', sans-serif;
 
-      /* Bảng màu Galaxy Neon (Tím - Xanh Blue - Đen - Trắng) đồng bộ Logo NOVA */
       --galaxy-blue: #00d2ff;
       --galaxy-indigo: #3b82f6;
       --galaxy-purple: #9333ea;
@@ -48,7 +47,7 @@
       --line: rgba(147, 51, 234, 0.16);
       --shadow: 0 22px 55px rgba(6, 4, 18, 0.16);
 
-      /* Biến ảnh nền động từ SITE_CONFIG */
+
       --hero-bg: none;
       --sports-bg: none;
       --games-bg: none;
@@ -461,14 +460,14 @@
     footer { background: #03020a; color: rgba(255, 255, 255, 0.6); padding: 28px 0; font-size: 12.5px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
     .footer-row { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
 
-    /* ANIMATION HIỂN THỊ */
+
     [data-reveal] {
       opacity: 0; transform: translateY(30px);
       transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
     }
     [data-reveal].is-visible { opacity: 1; transform: none; }
 
-    /* RESPONSIVE LAYOUT */
+
     @media (max-width: 1020px) {
       .game-grid { grid-template-columns: repeat(2, 1fr); }
       .reason-grid, .review-grid { grid-template-columns: 1fr 1fr; }
@@ -500,7 +499,6 @@
   <header class="hero" id="home">
     <div class="container">
       <div class="hero-top">
-        <!-- Link logo dẫn về trang chủ được quản lý tập trung tại SITE_CONFIG.links.home -->
         <a class="brand js-link js-logo" data-link="home" href="https://nova.vegas/" aria-label="NOVA.VEGAS Thể Thao trang chủ"></a>
       </div>
 
@@ -616,12 +614,12 @@
     const SITE_CONFIG = {
       /* 1. QUẢN LÝ TOÀN BỘ ĐƯỜNG DẪN HREF TẠI MỘT NƠI DUY NHẤT */
       links: {
-        home:     "https://nova.vegas/",           // Link trang chủ (Logo)
-        register: "https://nova.vegas/register",   // Link nút Đăng Ký / Tham Gia Ngay
-        login:    "https://nova.vegas/login",      // Link nút Đăng Nhập
-        sports:   "https://nova.vegas/sports",     // Link sảnh Thể Thao / Bóng Đá
-        odds:     "https://nova.vegas/keo-nha-cai",// Link bảng Kèo Nhà Cái
-        detail:   "https://nova.vegas/games"       // Link các sảnh game khác
+        home:     "https://nova.vegas/",          
+        register: "https://nova.vegas/register", 
+        login:    "https://nova.vegas/login",    
+        sports:   "https://nova.vegas/sports",    
+        odds:     "https://nova.vegas/keo-nha-cai",
+        detail:   "https://nova.vegas/games"    
       },
 
       /* 2. THÔNG TIN THƯƠNG HIỆU */
@@ -631,10 +629,10 @@
         canonical: "https://nova.vegas/"
       },
 
-      /* 3. HÌNH ẢNH, LOGO & IFRAME TỶ SỐ */
+  
       assets: {
-        /* Dán URL file ảnh logo NOVA của bạn vào đây. Nếu để trống (""), trang sẽ tự động hiển thị Logo SVG Galaxy NOVA.VEGAS chuẩn màu */
-        logo: "",
+      
+        logo: "/images/nova-logo.webp",
         heroBg: "https://i.pinimg.com/1200x/5a/c7/90/5ac790da041ae39454d33ac067b2346e.jpg",
         scoreboardIframe: "https://keonhacai.cat/iframe/",
         sportsBg: "https://i.pinimg.com/736x/9c/0e/a8/9c0ea832786e353893ca667ead9518ea.jpg",
@@ -644,7 +642,6 @@
         ogImage: "https://example.com/nova-vegas-og.jpg"
       },
 
-      /* 4. NỘI DUNG VĂN BẢN & HEADING CHUẨN SEO TỪ KHÓA NOVA VEGAS */
       text: {
         hero: {
           eyebrow: "Bóng đá NOVA Vegas • Kèo Nhà Cái • Tỷ Số Trực Tuyến",
@@ -686,7 +683,6 @@
         }
       },
 
-      /* 5. CẤU HÌNH SEO META */
       seo: {
         title: "Thể Thao NOVA Vegas | Cá Cược Bóng Đá NOVA Vegas, Kèo Nhà Cái & Tỷ Số Trực Tuyến",
         description: "Thể thao NOVA Vegas (NOVA.VEGAS) - Sảnh cá cược bóng đá NOVA Vegas, đá bóng NOVA Vegas đẳng cấp. Cập nhật tỷ số bóng đá trực tuyến và kèo nhà cái chuẩn xác 24/7.",
@@ -694,7 +690,7 @@
         hashtags: "#NOVAVegas #TheThaoNOVAVegas #NOVAVegasTheThao #BongDaNOVAVegas #DaBongNOVAVegas #TySoBongDa #KeoNhaCai"
       },
 
-      /* 6. DANH SÁCH SẢNH THỂ THAO & GAME (Section 3) */
+ 
       games: [
         { title: "Bóng Đá NOVA Vegas", desc: "Đặt cược đá bóng NOVA Vegas mọi giải đấu lớn: Ngoại Hạng Anh, C1, La Liga với kèo nhà cái siêu hấp dẫn.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/the-thao-jun88-anh.webp", badge: "FOOTBALL", link: "sports" },
         { title: "Thể Thao Tổng Hợp", desc: "Đa dạng bộ môn bóng rổ, tennis, cầu lông cùng bảng tỷ số bóng đá và thể thao cập nhật liên tục.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/esprt-jun88-anh.webp", badge: "SPORTS", link: "sports" },
@@ -716,7 +712,7 @@
         { icon: "🎧", title: "Hỗ Trợ Khách Hàng 24/7", desc: "Đội ngũ CSKH chuyên nghiệp luôn túc trực 24/7, sẵn sàng giải đáp mọi thắc mắc về kèo nhà cái và giao dịch trong tích tắc." }
       ],
 
-      /* 8. ĐÁNH GIÁ CỦA NGƯỜI CHƠI (Section 5) */
+
       reviews: [
         { name: "Minh Hoàng", role: "Hội viên VIP Thể Thao", avatar: "MH", quote: "Tôi chuyển sang chơi bóng đá NOVA Vegas được hơn 6 tháng. Bảng kèo nhà cái ở đây ra rất sớm, tỷ lệ ăn cao và thanh toán thắng cược cực nhanh." },
         { name: "Tuấn Kiệt", role: "Chuyên gia Soi Kèo", avatar: "TK", quote: "Điểm tôi thích nhất ở NOVA Vegas thể thao là bảng tỷ số bóng đá cập nhật siêu nhạy, giao diện tối màu tím xanh nhìn ban đêm rất dịu mắt." },
