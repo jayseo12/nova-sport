@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070514">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="google" content="notranslate">
+  <link rel="canonical" href="https://nova.vegas/">
+
+  <!-- SEO Meta Tags chuẩn hóa cho NOVA Vegas Thể Thao -->
+  <title>Thể Thao NOVA Vegas | Cá Cược Bóng Đá NOVA Vegas, Kèo Nhà Cái & Tỷ Số Trực Tuyến</title>
+  <meta name="description" content="Thể thao NOVA Vegas (NOVA.VEGAS) - Sảnh cá cược bóng đá NOVA Vegas, đá bóng NOVA Vegas đẳng cấp. Cập nhật tỷ số bóng đá trực tuyến và kèo nhà cái chuẩn xác 24/7.">
+  <meta name="keywords" content="thể thao NOVA Vegas, NOVA Vegas thể thao, bóng đá NOVA Vegas, đá bóng NOVA Vegas, tỷ số bóng đá, kèo nhà cái, NOVA.VEGAS">
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Thể Thao NOVA Vegas | Cá Cược Bóng Đá & Kèo Nhà Cái Đỉnh Cao">
+  <meta property="og:description" content="Trải nghiệm sảnh thể thao NOVA Vegas, soi kèo nhà cái và theo dõi tỷ số bóng đá trực tuyến nhanh nhất thị trường.">
+  <meta property="og:image" content="https://example.com/nova-vegas-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Thể Thao NOVA Vegas | Cá Cược Bóng Đá & Kèo Nhà Cái Đỉnh Cao">
+  <meta name="twitter:description" content="Trải nghiệm sảnh thể thao NOVA Vegas, soi kèo nhà cái và theo dõi tỷ số bóng đá trực tuyến nhanh nhất thị trường.">
+  <meta name="twitter:image" content="https://example.com/nova-vegas-og.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-heading: 'Barlow Condensed', 'Montserrat', sans-serif;
+
+      /* Bảng màu Galaxy Neon (Tím - Xanh Blue - Đen - Trắng) đồng bộ Logo NOVA */
+      --galaxy-blue: #00d2ff;
+      --galaxy-indigo: #3b82f6;
+      --galaxy-purple: #9333ea;
+      --galaxy-magenta: #d946ef;
+      --galaxy-dark: #060412;
+      --galaxy-surface: #0e0a24;
+      --ink: #0f172a;
+      --muted: #475569;
+      --white: #ffffff;
+      --bg: #f5f6ff;
+      --line: rgba(147, 51, 234, 0.16);
+      --shadow: 0 22px 55px rgba(6, 4, 18, 0.16);
+
+      /* Biến ảnh nền động từ SITE_CONFIG */
+      --hero-bg: none;
+      --sports-bg: none;
+      --games-bg: none;
+      --reasons-bg: none;
+      --reviews-bg: none;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    button, input { font: inherit; }
+
+    .container { width: min(1300px, calc(100% - 32px)); margin-inline: auto; }
+    .section { position: relative; padding: 56px 0; overflow: hidden; }
+
+    .section::before {
+      content: "";
+      position: absolute;
+      inset: auto -20% -60% auto;
+      width: 540px; height: 540px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(147, 51, 234, 0.14), rgba(0, 210, 255, 0.06) 45%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+      color: #6d28d9; background: rgba(147, 51, 234, 0.08);
+      padding: 8px 18px; border-radius: 999px;
+      border: 1px solid rgba(147, 51, 234, 0.22);
+      box-shadow: 0 4px 14px rgba(147, 51, 234, 0.08);
+    }
+    .eyebrow::before {
+      content: ""; width: 8px; height: 8px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--galaxy-blue), var(--galaxy-magenta));
+      box-shadow: 0 0 0 5px rgba(217, 70, 239, 0.18);
+    }
+
+    h1, h2, h3, p { margin: 0; }
+
+    .section-head {
+      text-align: center; max-width: 880px; margin: 0 auto 44px;
+      position: relative; z-index: 2;
+    }
+    .section-head h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(36px, 5.2vw, 62px);
+      line-height: 1.18;
+      text-transform: uppercase; letter-spacing: -0.01em;
+      margin: 12px 0 14px; color: var(--galaxy-dark);
+      font-weight: 900;
+      text-shadow: 0 2px 10px rgba(6, 4, 18, 0.06);
+    }
+    .section-head h2 span {
+      background: linear-gradient(135deg, #0284c7 0%, #6366f1 45%, #c026d3 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+      padding-top: 0.08em;
+      padding-bottom: 0.04em;
+    }
+    .section-head p {
+      color: var(--muted); font-size: 16px; font-weight: 500;
+      max-width: 740px; margin: 0 auto;
+    }
+
+    /* =========================
+       SECTION 1 — HERO (COSMIC GALAXY THEME)
+       ========================= */
+    .hero {
+      min-height: 500px;
+      padding: 40px 0 74px;
+      position: relative;
+      isolation: isolate;
+      color: var(--white);
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(6, 4, 18, 0.88), rgba(24, 10, 58, 0.82)),
+        var(--hero-bg),
+        radial-gradient(circle at 20% 20%, #0b2447 0%, #1a0b3b 48%, #060412 100%);
+      background-size: cover, cover, cover;
+      background-position: center;
+    }
+    /* Lưới tọa độ Galaxy */
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(0, 210, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(217, 70, 239, 0.07) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, black 45%, transparent 98%);
+      z-index: -1;
+    }
+    /* Tinh vân Tím - Xanh Blue phát sáng */
+    .hero::after {
+      content: ""; position: absolute; right: -80px; top: -100px;
+      width: 560px; height: 560px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 70, 239, 0.32), rgba(0, 210, 255, 0.18) 45%, transparent 72%);
+      filter: blur(48px); z-index: -1;
+    }
+    .hero-top { display: flex; justify-content: center; position: relative; z-index: 2; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 14px;
+      font-size: 30px; font-weight: 900; letter-spacing: .06em; color: var(--white);
+      font-family: var(--font-heading);
+      transition: transform 0.3s ease;
+    }
+    .brand:hover { transform: scale(1.03); }
+    .brand-logo {
+      height: 68px; width: auto; object-fit: contain;
+      filter: drop-shadow(0 6px 24px rgba(0, 210, 255, 0.4));
+    }
+    .brand-svg-wrap {
+      display: inline-flex;
+      align-items: center;
+      filter: drop-shadow(0 6px 26px rgba(168, 85, 247, 0.45));
+    }
+
+    .hero-copy { text-align: center; max-width: 980px; margin: 34px auto 0; position: relative; z-index: 2; }
+    .hero-copy .eyebrow {
+      color: var(--white); background: rgba(14, 10, 36, 0.65);
+      border: 1px solid rgba(0, 210, 255, 0.42);
+      backdrop-filter: blur(12px);
+    }
+    .hero-copy .eyebrow::before {
+      background: var(--galaxy-blue); box-shadow: 0 0 0 6px rgba(0, 210, 255, 0.25);
+    }
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(40px, 6.2vw, 80px);
+      line-height: 1.15;
+      text-transform: uppercase; letter-spacing: -0.01em; margin: 18px 0 18px;
+      font-weight: 900;
+      text-shadow: 0 4px 25px rgba(0, 0, 0, 0.7);
+    }
+    .hero h1 span {
+      display: block;
+      background: linear-gradient(90deg, #00d2ff 0%, #60a5fa 42%, #e879f9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 18px rgba(217, 70, 239, 0.5));
+      padding-top: 0.12em;
+      padding-bottom: 0.05em;
+    }
+    .hero-copy p {
+      max-width: 780px; margin: 0 auto;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 18px; font-weight: 500;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+    }
+    .cta-row { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 34px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 54px; padding: 0 34px; border-radius: 999px;
+      font-weight: 800; font-size: 15px; letter-spacing: .04em;
+      border: 1px solid transparent;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative; overflow: hidden; cursor: pointer;
+    }
+    .btn::after {
+      content: ""; position: absolute; top: -20%; left: -120%;
+      width: 60%; height: 140%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: skewX(-20deg); transition: .6s ease;
+    }
+    .btn:hover::after { left: 125%; }
+    .btn:hover { transform: translateY(-3px) scale(1.02); }
+    .btn-primary {
+      background: linear-gradient(135deg, #00d2ff 0%, #7c3aed 52%, #d946ef 100%);
+      color: var(--white);
+      box-shadow: 0 12px 32px rgba(124, 58, 237, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.25) inset;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+    }
+    .btn-primary:hover {
+      box-shadow: 0 16px 40px rgba(0, 210, 255, 0.5), 0 0 26px rgba(217, 70, 239, 0.55);
+    }
+    .btn-ghost {
+      color: var(--white); border-color: rgba(0, 210, 255, 0.5);
+      background: rgba(14, 10, 36, 0.55);
+      backdrop-filter: blur(10px);
+    }
+    .btn-ghost:hover {
+      background: rgba(0, 210, 255, 0.18);
+      border-color: var(--galaxy-blue);
+      box-shadow: 0 0 22px rgba(0, 210, 255, 0.35);
+    }
+
+    /* =========================
+       SECTION 2 — SPORTS (SCOREBOARD & KÈO NHÀ CÁI)
+       ========================= */
+    .sports {
+      background:
+        linear-gradient(rgba(245, 246, 255, 0.88), rgba(238, 242, 255, 0.92)),
+        var(--sports-bg),
+        linear-gradient(#f5f6ff, #eef2ff);
+      background-size: cover, cover, cover;
+      background-position: center;
+    }
+    .sports-grid { display: flex; justify-content: center; position: relative; z-index: 1; }
+    .scoreboard {
+      width: min(100%, 1400px);
+      border-radius: 24px; overflow: hidden;
+      box-shadow: var(--shadow); border: 1px solid var(--line);
+      background: var(--white);
+      display: flex; flex-direction: column;
+    }
+    .scoreboard-title {
+      min-height: 74px; padding: 16px 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex; justify-content: space-between; align-items: center; gap: 14px;
+      background: linear-gradient(90deg, #060412 0%, #170d38 55%, #0c1e3d 100%);
+      color: var(--white);
+    }
+    .scoreboard-title strong {
+      font-size: 20px; font-weight: 800; color: var(--white);
+      font-family: var(--font-heading); letter-spacing: 0.03em;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .scoreboard-actions {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    }
+    .quick-odds-link {
+      font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
+      color: #060412; background: linear-gradient(135deg, #00d2ff, #60a5fa);
+      padding: 7px 16px; border-radius: 999px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .quick-odds-link:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 16px rgba(0, 210, 255, 0.6);
+    }
+    .live-pill {
+      font-size: 11px; font-weight: 900; letter-spacing: .12em;
+      text-transform: uppercase; background: rgba(217, 70, 239, 0.18); color: #f0abfc;
+      padding: 6px 14px; border-radius: 999px;
+      border: 1px solid rgba(217, 70, 239, 0.45);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .live-pill::before {
+      content: ""; width: 7px; height: 7px; border-radius: 50%; background: #e879f9;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(232, 121, 249, 0.75); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(232, 121, 249, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(232, 121, 249, 0); }
+    }
+    .scoreboard-iframe { width: 100%; min-height: 580px; background: var(--white); overflow: hidden; }
+    .scoreboard-iframe iframe {
+      display: block; width: 100%; height: 900px; min-height: 580px; border: 0; margin: 0; padding: 0;
+    }
+
+    /* =========================
+       SECTION 3 — GAMES (SẢNH THỂ THAO & GIẢI TRÍ NOVA VEGAS)
+       ========================= */
+    .games {
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.95), rgba(245, 243, 255, 0.98)),
+        var(--games-bg), var(--white);
+      background-size: cover, cover, cover; background-position: center;
+    }
+    .game-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; z-index: 1; }
+    .game-card {
+      border-radius: 20px; overflow: hidden; border: 1px solid var(--line);
+      background: var(--white); box-shadow: 0 10px 30px rgba(6, 4, 18, 0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      display: flex; flex-direction: column;
+    }
+    .game-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 22px 44px rgba(124, 58, 237, 0.18);
+      border-color: rgba(0, 210, 255, 0.5);
+    }
+    .game-visual {
+      aspect-ratio: 1.3/1; position: relative; overflow: hidden;
+      background-position: center; background-size: cover; background-repeat: no-repeat;
+      transition: transform 0.5s ease;
+    }
+    .game-card:hover .game-visual { transform: scale(1.05); }
+    .game-visual::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(6, 4, 18, 0.05) 35%, rgba(6, 4, 18, 0.85) 100%);
+      z-index: 1;
+    }
+    .g-badge {
+      position: absolute; right: 12px; top: 12px; padding: 6px 12px;
+      background: rgba(6, 4, 18, 0.85); backdrop-filter: blur(6px);
+      border: 1px solid rgba(0, 210, 255, 0.45);
+      border-radius: 999px; color: var(--galaxy-blue);
+      font-size: 11px; font-weight: 800; letter-spacing: 0.06em; z-index: 2;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    .game-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
+    .game-body h3 { font-size: 20px; font-weight: 800; color: var(--galaxy-dark); font-family: var(--font-heading); letter-spacing: 0.01em; line-height: 1.25; }
+    .game-body p { font-size: 13.5px; color: var(--muted); margin-top: 6px; line-height: 1.5; font-weight: 500; }
+    .game-body .link {
+      display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 14px;
+      font-size: 13px; color: #6d28d9; font-weight: 800;
+      transition: gap 0.2s ease, color 0.2s ease;
+    }
+    .game-card:hover .link { gap: 10px; color: #0284c7; }
+
+    /* =========================
+       SECTION 4 — REASONS (ƯU ĐIỂM THỂ THAO NOVA VEGAS)
+       ========================= */
+    .reasons {
+      background:
+        linear-gradient(rgba(240, 237, 255, 0.92), rgba(232, 244, 255, 0.96)),
+        var(--reasons-bg),
+        linear-gradient(180deg, #f0edff, #e8f4ff);
+      background-size: cover, cover, cover; background-position: center;
+    }
+    .reason-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; position: relative; z-index: 1; }
+    .reason {
+      padding: 32px 28px; border-radius: 22px;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(147, 51, 234, 0.14);
+      box-shadow: 0 14px 35px rgba(6, 4, 18, 0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    .reason:hover {
+      transform: translateY(-5px);
+      background: var(--white);
+      border-color: rgba(0, 210, 255, 0.45);
+      box-shadow: 0 18px 42px rgba(124, 58, 237, 0.14);
+    }
+    .reason .ico {
+      width: 52px; height: 52px; border-radius: 16px;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, #00d2ff, #6366f1, #c026d3);
+      color: var(--white); font-size: 24px; box-shadow: 0 10px 24px rgba(124, 58, 237, 0.32);
+    }
+    .reason h3 { margin-top: 20px; font-size: 20px; font-weight: 800; color: var(--galaxy-dark); font-family: var(--font-heading); line-height: 1.25; }
+    .reason p { color: var(--muted); font-size: 14px; margin-top: 8px; font-weight: 500; }
+
+    /* =========================
+       SECTION 5 — REVIEWS (ĐÁNH GIÁ TỪ CỘNG ĐỒNG)
+       ========================= */
+    .reviews {
+      background:
+        linear-gradient(rgba(6, 4, 18, 0.96), rgba(18, 9, 46, 0.98)),
+        var(--reviews-bg), var(--galaxy-dark);
+      background-size: cover, cover, cover; background-position: center;
+      color: var(--white);
+    }
+    .reviews .section-head h2 { color: var(--white); text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); }
+    .reviews .section-head h2 span {
+      background: linear-gradient(90deg, #00d2ff, #e879f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .reviews .section-head p { color: rgba(255, 255, 255, 0.78); }
+    .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; position: relative; z-index: 1; }
+    .review {
+      padding: 28px; border-radius: 22px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.07), rgba(147, 51, 234, 0.08));
+      border: 1px solid rgba(0, 210, 255, 0.2);
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .review:hover {
+      transform: translateY(-4px);
+      border-color: rgba(217, 70, 239, 0.45);
+    }
+    .stars { color: var(--galaxy-blue); letter-spacing: 2px; font-size: 14px; text-shadow: 0 0 12px rgba(0, 210, 255, 0.6); }
+    .review p { font-size: 15px; color: rgba(255, 255, 255, 0.92); margin: 16px 0 22px; font-style: italic; line-height: 1.6; }
+    .person { display: flex; align-items: center; gap: 14px; }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+      background: linear-gradient(135deg, #00d2ff, #9333ea); font-weight: 800; color: var(--white);
+      box-shadow: 0 6px 16px rgba(147, 51, 234, 0.4);
+    }
+    .person strong { display: block; font-size: 14px; font-weight: 700; color: var(--white); }
+    .person span { display: block; font-size: 12px; color: rgba(255, 255, 255, 0.6); }
+
+    /* FOOTER CTA */
+    .footer-cta {
+      padding: 80px 0;
+      background: linear-gradient(135deg, #060412 0%, #2e1065 48%, #701a75 100%);
+      color: var(--white); text-align: center; position: relative; overflow: hidden;
+      border-top: 1px solid rgba(0, 210, 255, 0.2);
+    }
+    .footer-cta::before {
+      content: ""; position: absolute; inset: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(0, 210, 255, 0.26), transparent 65%);
+      pointer-events: none;
+    }
+    .footer-cta h2 {
+      font-family: var(--font-heading); font-size: clamp(36px, 5.8vw, 66px);
+      text-transform: uppercase; line-height: 1.18; font-weight: 900;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+    }
+    .footer-cta p {
+      max-width: 740px; margin: 14px auto 30px;
+      color: rgba(255, 255, 255, 0.92); font-size: 16px; font-weight: 500;
+    }
+    footer { background: #03020a; color: rgba(255, 255, 255, 0.6); padding: 28px 0; font-size: 12.5px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+
+    /* ANIMATION HIỂN THỊ */
+    [data-reveal] {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [data-reveal].is-visible { opacity: 1; transform: none; }
+
+    /* RESPONSIVE LAYOUT */
+    @media (max-width: 1020px) {
+      .game-grid { grid-template-columns: repeat(2, 1fr); }
+      .reason-grid, .review-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .hero { min-height: 500px; padding-top: 30px; }
+      .brand-logo { height: 52px; }
+      .section { padding: 50px 0; }
+      .game-grid, .reason-grid, .review-grid { grid-template-columns: 1fr; }
+      .scoreboard-title { padding: 14px 16px; flex-direction: column; align-items: flex-start; }
+      .scoreboard-iframe { min-height: 700px; }
+      .scoreboard-iframe iframe { height: 1000px; min-height: 700px; }
+      .footer-row { flex-direction: column; text-align: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .01ms!important;
+        animation-iteration-count: 1!important;
+        transition-duration: .01ms!important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- SECTION 1 — HERO (THỂ THAO NOVA VEGAS) -->
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="hero-top">
+        <!-- Link logo dẫn về trang chủ được quản lý tập trung tại SITE_CONFIG.links.home -->
+        <a class="brand js-link js-logo" data-link="home" href="https://nova.vegas/" aria-label="NOVA.VEGAS Thể Thao trang chủ"></a>
+      </div>
+
+      <div class="hero-copy" data-reveal>
+        <div class="eyebrow js-text" data-key="hero.eyebrow">Bóng đá NOVA Vegas • Kèo Nhà Cái • Tỷ Số Trực Tuyến</div>
+        <h1 class="js-hero-title">Thể Thao NOVA Vegas <span>Bóng Đá &amp; Tỷ Số Trực Tuyến</span></h1>
+        <p class="js-text" data-key="hero.desc">NOVA Vegas thể thao – Đấu trường cá cược bóng đá NOVA Vegas thế hệ mới. Cập nhật tỷ số bóng đá chuẩn từng giây và bảng kèo nhà cái tỷ lệ thưởng cao nhất thị trường.</p>
+
+        <div class="cta-row">
+          <!-- Thay link đăng ký tại SITE_CONFIG.links.register -->
+          <a class="btn btn-primary js-link js-text" data-key="hero.btnRegister" data-link="register" href="https://nova.vegas/register" rel="nofollow noopener">
+            ĐĂNG KÝ NGAY <span>↗</span>
+          </a>
+          <!-- Thay link đăng nhập tại SITE_CONFIG.links.login -->
+          <a class="btn btn-ghost js-link js-text" data-key="hero.btnLogin" data-link="login" href="https://nova.vegas/login" rel="nofollow noopener">
+            ĐĂNG NHẬP <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 2 — SPORTS (TỶ SỐ BÓNG ĐÁ & KÈO NHÀ CÁI NOVA VEGAS) -->
+    <section class="section sports" id="sports">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow js-text" data-key="sports.eyebrow">Live Score &amp; Bảng Kèo Nhà Cái</div>
+          <h2 class="js-head-title" data-key="sports">Tỷ số bóng đá &amp; <span>Kèo nhà cái hôm nay</span></h2>
+          <p class="js-text" data-key="sports.desc">Theo dõi lịch thi đấu đá bóng NOVA Vegas, cập nhật tỷ số bóng đá trực tuyến và biến động kèo nhà cái (Châu Á, Tài Xỉu, 1X2) chính xác theo thời gian thực.</p>
+        </div>
+
+        <div class="sports-grid">
+          <article class="scoreboard" data-reveal aria-label="Bảng tỷ số bóng đá trực tuyến NOVA Vegas">
+            <div class="scoreboard-title">
+              <strong class="js-text" data-key="sports.scoreboardTitle">Bảng Tỷ Số Bóng Đá Trực Tuyến NOVA.VEGAS</strong>
+              <div class="scoreboard-actions">
+                <a class="quick-odds-link js-link" data-link="odds" href="https://nova.vegas/sports" rel="nofollow noopener">Soi Kèo Nhà Cái ↗</a>
+                <span class="live-pill">LIVE 24/7</span>
+              </div>
+            </div>
+            <div class="scoreboard-iframe">
+              <iframe
+                src="about:blank"
+                title="Bảng tỷ số bóng đá trực tuyến và kèo nhà cái NOVA Vegas"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — GAMES (CÁC SẢNH THỂ THAO & GIẢI TRÍ NOVA VEGAS) -->
+    <section class="section games" id="games">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow js-text" data-key="games.eyebrow">Hệ Sinh Thái Giải Trí Galaxy</div>
+          <h2 class="js-head-title" data-key="games">Sảnh cược hot tại <span>NOVA Vegas thể thao</span></h2>
+          <p class="js-text" data-key="games.desc">Không chỉ nổi bật với đá bóng NOVA Vegas, hệ thống còn quy tụ đầy đủ các sảnh thể thao điện tử, casino trực tuyến và trò chơi đổi thưởng đỉnh cao.</p>
+        </div>
+        <div class="game-grid" id="gameGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — REASONS (LÝ DO CHỌN BÓNG ĐÁ NOVA VEGAS) -->
+    <section class="section reasons" id="reasons">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow js-text" data-key="reasons.eyebrow">Chuẩn Mực Cá Cược Hiện Đại</div>
+          <h2 class="js-head-title" data-key="reasons">Lý do lựa chọn <span>bóng đá NOVA Vegas</span></h2>
+          <p class="js-text" data-key="reasons.desc">Thể thao NOVA Vegas kiến tạo không gian soi kèo nhà cái minh bạch, nạp rút tự động 1:1 và bảo mật chuẩn ngân hàng quốc tế.</p>
+        </div>
+        <div class="reason-grid" id="reasonGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — REVIEWS (ĐÁNH GIÁ TỪ NGƯỜI CHƠI) -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow js-text" data-key="reviews.eyebrow" style="color: #00d2ff; background: rgba(0,210,255,0.1); border-color: rgba(0,210,255,0.3);">Trải Nghiệm Thực Tế</div>
+          <h2 class="js-head-title" data-key="reviews">Cộng đồng nói gì về <span>thể thao NOVA Vegas?</span></h2>
+          <p class="js-text" data-key="reviews.desc">Hàng trăm nghìn cược thủ tin chọn đá bóng NOVA Vegas mỗi ngày nhờ tốc độ cập nhật tỷ số bóng đá siêu nhạy và thanh toán sòng phẳng.</p>
+        </div>
+        <div class="review-grid" id="reviewGrid"></div>
+      </div>
+    </section>
+
+    <!-- FOOTER CTA -->
+    <section class="footer-cta">
+      <div class="container" data-reveal>
+        <h2 class="js-text" data-key="footerCta.title">Bùng nổ đam mê cùng thể thao NOVA Vegas</h2>
+        <p class="js-text" data-key="footerCta.desc">Đăng ký tài khoản NOVA.VEGAS ngay hôm nay để nhận gói thưởng nạp đầu thể thao, soi kèo nhà cái chuẩn xác và chinh phục mọi trận cầu đỉnh cao.</p>
+        <a class="btn btn-primary js-link js-text" data-key="footerCta.btn" data-link="register" href="https://nova.vegas/register" rel="nofollow noopener">THAM GIA NGAY <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="year"></span> <span class="js-text" data-key="brand.copyright">NOVA.VEGAS – Nền Tảng Thể Thao &amp; Bóng Đá Trực Tuyến Uy Tín</span></span>
+      <span class="js-text" data-key="seo.hashtags">#NOVAVegas #TheThaoNOVAVegas #NOVAVegasTheThao #BongDaNOVAVegas #DaBongNOVAVegas #TySoBongDa #KeoNhaCai</span>
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================================
+       BẢNG CẤU HÌNH TRUNG TÂM (SITE_CONFIG) — DỄ DÀNG THAY ĐỔI LINK HREF & CONTENT
+       ========================================================================= */
+    const SITE_CONFIG = {
+      /* 1. QUẢN LÝ TOÀN BỘ ĐƯỜNG DẪN HREF TẠI MỘT NƠI DUY NHẤT */
+      links: {
+        home:     "https://nova.vegas/",           // Link trang chủ (Logo)
+        register: "https://nova.vegas/register",   // Link nút Đăng Ký / Tham Gia Ngay
+        login:    "https://nova.vegas/login",      // Link nút Đăng Nhập
+        sports:   "https://nova.vegas/sports",     // Link sảnh Thể Thao / Bóng Đá
+        odds:     "https://nova.vegas/keo-nha-cai",// Link bảng Kèo Nhà Cái
+        detail:   "https://nova.vegas/games"       // Link các sảnh game khác
+      },
+
+      /* 2. THÔNG TIN THƯƠNG HIỆU */
+      brand: {
+        name: "NOVA.VEGAS",
+        copyright: "NOVA.VEGAS – Nền Tảng Thể Thao & Bóng Đá Trực Tuyến Uy Tín",
+        canonical: "https://nova.vegas/"
+      },
+
+      /* 3. HÌNH ẢNH, LOGO & IFRAME TỶ SỐ */
+      assets: {
+        /* Dán URL file ảnh logo NOVA của bạn vào đây. Nếu để trống (""), trang sẽ tự động hiển thị Logo SVG Galaxy NOVA.VEGAS chuẩn màu */
+        logo: "",
+        heroBg: "https://i.pinimg.com/1200x/5a/c7/90/5ac790da041ae39454d33ac067b2346e.jpg",
+        scoreboardIframe: "https://keonhacai.cat/iframe/",
+        sportsBg: "https://i.pinimg.com/736x/9c/0e/a8/9c0ea832786e353893ca667ead9518ea.jpg",
+        gamesBg: "",
+        reasonsBg: "",
+        reviewsBg: "",
+        ogImage: "https://example.com/nova-vegas-og.jpg"
+      },
+
+      /* 4. NỘI DUNG VĂN BẢN & HEADING CHUẨN SEO TỪ KHÓA NOVA VEGAS */
+      text: {
+        hero: {
+          eyebrow: "Bóng đá NOVA Vegas • Kèo Nhà Cái • Tỷ Số Trực Tuyến",
+          mainTitle: "Thể Thao NOVA Vegas",
+          highlightTitle: "Bóng Đá & Tỷ Số Trực Tuyến",
+          desc: "NOVA Vegas thể thao – Đấu trường cá cược bóng đá NOVA Vegas thế hệ mới. Cập nhật tỷ số bóng đá chuẩn từng giây và bảng kèo nhà cái tỷ lệ thưởng cao nhất thị trường.",
+          btnRegister: "ĐĂNG KÝ NGAY <span>↗</span>",
+          btnLogin: "ĐĂNG NHẬP <span>↗</span>"
+        },
+        sports: {
+          eyebrow: "Live Score & Bảng Kèo Nhà Cái",
+          titleMain: "Tỷ số bóng đá &",
+          titleHighlight: "Kèo nhà cái hôm nay",
+          desc: "Theo dõi lịch thi đấu đá bóng NOVA Vegas, cập nhật tỷ số bóng đá trực tuyến và biến động kèo nhà cái (Châu Á, Tài Xỉu, 1X2) chính xác theo thời gian thực.",
+          scoreboardTitle: "Bảng Tỷ Số Bóng Đá Trực Tuyến NOVA.VEGAS"
+        },
+        games: {
+          eyebrow: "Hệ Sinh Thái Giải Trí Galaxy",
+          titleMain: "Sảnh cược hot tại",
+          titleHighlight: "NOVA Vegas thể thao",
+          desc: "Không chỉ nổi bật với đá bóng NOVA Vegas, hệ thống còn quy tụ đầy đủ các sảnh thể thao điện tử, casino trực tuyến và trò chơi đổi thưởng đỉnh cao."
+        },
+        reasons: {
+          eyebrow: "Chuẩn Mực Cá Cược Hiện Đại",
+          titleMain: "Lý do lựa chọn",
+          titleHighlight: "bóng đá NOVA Vegas",
+          desc: "Thể thao NOVA Vegas kiến tạo không gian soi kèo nhà cái minh bạch, nạp rút tự động 1:1 và bảo mật chuẩn ngân hàng quốc tế."
+        },
+        reviews: {
+          eyebrow: "Trải Nghiệm Thực Tế",
+          titleMain: "Cộng đồng nói gì về",
+          titleHighlight: "thể thao NOVA Vegas?",
+          desc: "Hàng trăm nghìn cược thủ tin chọn đá bóng NOVA Vegas mỗi ngày nhờ tốc độ cập nhật tỷ số bóng đá siêu nhạy và thanh toán sòng phẳng."
+        },
+        footerCta: {
+          title: "Bùng nổ đam mê cùng thể thao NOVA Vegas",
+          desc: "Đăng ký tài khoản NOVA.VEGAS ngay hôm nay để nhận gói thưởng nạp đầu thể thao, soi kèo nhà cái chuẩn xác và chinh phục mọi trận cầu đỉnh cao.",
+          btn: "THAM GIA NGAY <span>↗</span>"
+        }
+      },
+
+      /* 5. CẤU HÌNH SEO META */
+      seo: {
+        title: "Thể Thao NOVA Vegas | Cá Cược Bóng Đá NOVA Vegas, Kèo Nhà Cái & Tỷ Số Trực Tuyến",
+        description: "Thể thao NOVA Vegas (NOVA.VEGAS) - Sảnh cá cược bóng đá NOVA Vegas, đá bóng NOVA Vegas đẳng cấp. Cập nhật tỷ số bóng đá trực tuyến và kèo nhà cái chuẩn xác 24/7.",
+        keywords: "thể thao NOVA Vegas, NOVA Vegas thể thao, bóng đá NOVA Vegas, đá bóng NOVA Vegas, tỷ số bóng đá, kèo nhà cái, NOVA.VEGAS",
+        hashtags: "#NOVAVegas #TheThaoNOVAVegas #NOVAVegasTheThao #BongDaNOVAVegas #DaBongNOVAVegas #TySoBongDa #KeoNhaCai"
+      },
+
+      /* 6. DANH SÁCH SẢNH THỂ THAO & GAME (Section 3) */
+      games: [
+        { title: "Bóng Đá NOVA Vegas", desc: "Đặt cược đá bóng NOVA Vegas mọi giải đấu lớn: Ngoại Hạng Anh, C1, La Liga với kèo nhà cái siêu hấp dẫn.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/the-thao-jun88-anh.webp", badge: "FOOTBALL", link: "sports" },
+        { title: "Thể Thao Tổng Hợp", desc: "Đa dạng bộ môn bóng rổ, tennis, cầu lông cùng bảng tỷ số bóng đá và thể thao cập nhật liên tục.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/esprt-jun88-anh.webp", badge: "SPORTS", link: "sports" },
+        { title: "eSports Đỉnh Cao", desc: "Sảnh cược thể thao điện tử LOL, Dota 2, CS2 với tỷ lệ kèo nhà cái cạnh tranh từng ván đấu.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/jun88-no-hu-anh.webp", badge: "ESPORTS", link: "detail" },
+        { title: "Live Casino Galaxy", desc: "Sòng bài trực tuyến chuẩn quốc tế với dàn Dealer chuyên nghiệp, truyền hình trực tiếp sắc nét.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/casino-jun88-hinh.webp", badge: "CASINO", link: "detail" },
+        { title: "Nổ Hũ Jackpot", desc: "Kho game slot vũ trụ rực rỡ, tỷ lệ nổ hũ cao và hiệu ứng đồ họa bùng nổ.", image: "https://productfeedtool.nl/wp-content/uploads/2026/07/jun88-no-hu-anh.webp", badge: "SLOT", link: "detail" },
+        { title: "Bắn Cá Đại Dương", desc: "Săn boss nhận thưởng lớn, vũ khí tối tân cùng trải nghiệm giải trí mượt mà.", image: "https://hamonline.nl/wp-content/uploads/2026/07/ban-ca-jun88-hot.webp", badge: "ARCADE", link: "detail" },
+        { title: "Game Bài Đổi Thưởng", desc: "Tụ hội các bàn đấu trí kịch tính với giao diện hiện đại, minh bạch tuyệt đối.", image: "https://hamonline.nl/wp-content/uploads/2026/07/game-bai-jun88-hot.webp", badge: "CARD", link: "detail" },
+        { title: "Xổ Số Siêu Tốc", desc: "Cập nhật kết quả nhanh chóng, tỷ lệ trả thưởng cao hàng đầu thị trường.", image: "https://hamonline.nl/wp-content/uploads/2026/07/xo-so-jun88-hot.webp", badge: "LOTTERY", link: "detail" }
+      ],
+
+      /* 7. LÝ DO LỰA CHỌN THỂ THAO NOVA VEGAS (Section 4) */
+      reasons: [
+        { icon: "⚽", title: "Kèo Nhà Cái Chuẩn Xác & Đa Dạng", desc: "Sảnh thể thao NOVA Vegas cung cấp đầy đủ kèo Châu Á, Châu Âu, Tài Xỉu, phạt góc và kèo rung với tỷ lệ ăn thưởng vượt trội." },
+        { icon: "⚡", title: "Cập Nhật Tỷ Số Bóng Đá Real-Time", desc: "Hệ thống dữ liệu đồng bộ trực tiếp từ sân cỏ giúp bạn nắm bắt tỷ số bóng đá, thẻ phạt và biến động trận đấu ngay tức thì." },
+        { icon: "💎", title: "Nạp Rút Tự Động 1:1 Siêu Tốc", desc: "Giao dịch thanh toán tại bóng đá NOVA Vegas được xử lý tự động chỉ trong 1–3 phút, hỗ trợ đa ngân hàng và ví điện tử." },
+        { icon: "🛡️", title: "Bảo Mật Dữ Liệu Chuẩn Galaxy", desc: "Ứng dụng công nghệ mã hóa SSL 256-bit đa tầng, bảo vệ tuyệt đối thông tin cá nhân và lịch sử cược của hội viên." },
+        { icon: "📱", title: "Tối Ưu Mọi Thiết Bị Di Động", desc: "Trải nghiệm đá bóng NOVA Vegas mượt mà trên cả iOS, Android và PC mà không lo giật lag vào khung giờ cao điểm." },
+        { icon: "🎧", title: "Hỗ Trợ Khách Hàng 24/7", desc: "Đội ngũ CSKH chuyên nghiệp luôn túc trực 24/7, sẵn sàng giải đáp mọi thắc mắc về kèo nhà cái và giao dịch trong tích tắc." }
+      ],
+
+      /* 8. ĐÁNH GIÁ CỦA NGƯỜI CHƠI (Section 5) */
+      reviews: [
+        { name: "Minh Hoàng", role: "Hội viên VIP Thể Thao", avatar: "MH", quote: "Tôi chuyển sang chơi bóng đá NOVA Vegas được hơn 6 tháng. Bảng kèo nhà cái ở đây ra rất sớm, tỷ lệ ăn cao và thanh toán thắng cược cực nhanh." },
+        { name: "Tuấn Kiệt", role: "Chuyên gia Soi Kèo", avatar: "TK", quote: "Điểm tôi thích nhất ở NOVA Vegas thể thao là bảng tỷ số bóng đá cập nhật siêu nhạy, giao diện tối màu tím xanh nhìn ban đêm rất dịu mắt." },
+        { name: "Quốc Bảo", role: "Cược thủ Ngoại Hạng Anh", avatar: "QB", quote: "Cuối tuần nào cũng vào đặt cược đá bóng NOVA Vegas. Nạp rút 1:1 uy tín, chưa bao giờ gặp tình trạng treo lệnh hay nghẽn mạng giờ cao điểm." }
+      ]
+    };
+
+    /* =========================================================================
+       ENGINE RENDER TỰ ĐỘNG TỪ SITE_CONFIG
+       ========================================================================= */
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Cập nhật năm bản quyền
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 2. Cập nhật SEO Meta Tags
+      document.title = SITE_CONFIG.seo.title;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", SITE_CONFIG.seo.description);
+      const metaKeywords = document.querySelector('meta[name="keywords"]');
+      if (metaKeywords) metaKeywords.setAttribute("content", SITE_CONFIG.seo.keywords);
+
+      // 3. Áp dụng hình nền động nếu có
+      const rootStyle = document.documentElement.style;
+      if (SITE_CONFIG.assets.heroBg) rootStyle.setProperty("--hero-bg", `url("${SITE_CONFIG.assets.heroBg}")`);
+      if (SITE_CONFIG.assets.sportsBg) rootStyle.setProperty("--sports-bg", `url("${SITE_CONFIG.assets.sportsBg}")`);
+      if (SITE_CONFIG.assets.gamesBg) rootStyle.setProperty("--games-bg", `url("${SITE_CONFIG.assets.gamesBg}")`);
+      if (SITE_CONFIG.assets.reasonsBg) rootStyle.setProperty("--reasons-bg", `url("${SITE_CONFIG.assets.reasonsBg}")`);
+      if (SITE_CONFIG.assets.reviewsBg) rootStyle.setProperty("--reviews-bg", `url("${SITE_CONFIG.assets.reviewsBg}")`);
+
+      // 4. Render Logo NOVA.VEGAS (Ảnh tùy chỉnh hoặc SVG Galaxy sắc nét)
+      const logoContainer = document.querySelector(".js-logo");
+      if (logoContainer) {
+        if (SITE_CONFIG.assets.logo) {
+          logoContainer.innerHTML = `<img class="brand-logo" src="${SITE_CONFIG.assets.logo}" alt="${SITE_CONFIG.brand.name}">`;
+        } else {
+          logoContainer.innerHTML = `
+            <span class="brand-svg-wrap">
+              <svg width="240" height="58" viewBox="0 0 240 58" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NOVA.VEGAS Logo">
+                <defs>
+                  <linearGradient id="novaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00D2FF"/>
+                    <stop offset="50%" stop-color="#7C3AED"/>
+                    <stop offset="100%" stop-color="#E879F9"/>
+                  </linearGradient>
+                  <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="70%" stop-color="#E0F2FE"/>
+                    <stop offset="100%" stop-color="#F5D0FE"/>
+                  </linearGradient>
+                </defs>
+                <!-- Biểu tượng ngôi sao tinh vân Galaxy -->
+                <rect x="4" y="7" width="44" height="44" rx="13" fill="url(#novaGrad)"/>
+                <path d="M26 14L29.5 23.5L39 27L29.5 30.5L26 40L22.5 30.5L13 27L22.5 23.5L26 14Z" fill="#FFFFFF"/>
+                <circle cx="37" cy="17" r="2.2" fill="#00D2FF"/>
+                <!-- Chữ NOVA.VEGAS -->
+                <text x="60" y="34" fill="url(#textGrad)" font-family="'Barlow Condensed', 'Montserrat', sans-serif" font-weight="900" font-size="31" letter-spacing="1.5">NOVA<tspan fill="#00D2FF">.</tspan><tspan fill="#E879F9">VEGAS</tspan></text>
+                <text x="61" y="48" fill="#93C5FD" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="9.5" letter-spacing="3.2">SPORTS &amp; GALAXY ARENA</text>
+              </svg>
+            </span>
+          `;
+        }
+      }
+
+      // 5. Render Hero Title
+      const heroTitleEl = document.querySelector(".js-hero-title");
+      if (heroTitleEl) {
+        heroTitleEl.innerHTML = `${SITE_CONFIG.text.hero.mainTitle} <span>${SITE_CONFIG.text.hero.highlightTitle}</span>`;
+      }
+
+      // 6. Render Section Headings
+      document.querySelectorAll(".js-head-title").forEach(el => {
+        const key = el.dataset.key;
+        if (SITE_CONFIG.text[key]) {
+          el.innerHTML = `${SITE_CONFIG.text[key].titleMain} <span>${SITE_CONFIG.text[key].titleHighlight}</span>`;
+        }
+      });
+
+      // 7. Render toàn bộ văn bản theo data-key
+      document.querySelectorAll(".js-text").forEach(el => {
+        const path = el.dataset.key.split(".");
+        let val = SITE_CONFIG.text;
+        if (path[0] === "brand") val = SITE_CONFIG.brand;
+        else if (path[0] === "seo") val = SITE_CONFIG.seo;
+
+        const target = path[0] === "brand" || path[0] === "seo" ? val[path[1]] : path.reduce((acc, k) => acc && acc[k], val);
+        if (target) el.innerHTML = target;
+      });
+
+      // 8. Gán đồng bộ toàn bộ link href từ SITE_CONFIG.links
+      document.querySelectorAll(".js-link").forEach(el => {
+        const linkKey = el.dataset.link;
+        if (linkKey && SITE_CONFIG.links[linkKey]) {
+          el.setAttribute("href", SITE_CONFIG.links[linkKey]);
+        }
+      });
+
+      // 9. Gán nguồn Iframe bảng tỷ số bóng đá
+      const iframeEl = document.querySelector(".scoreboard-iframe iframe");
+      if (iframeEl && SITE_CONFIG.assets.scoreboardIframe) {
+        iframeEl.setAttribute("src", SITE_CONFIG.assets.scoreboardIframe);
+      }
+
+      // 10. Render Grid Sảnh Game (Section 3)
+      const gameGrid = document.getElementById("gameGrid");
+      if (gameGrid) {
+        gameGrid.innerHTML = SITE_CONFIG.games.map(item => {
+          const href = SITE_CONFIG.links[item.link] || SITE_CONFIG.links.detail;
+          return `
+            <article class="game-card" data-reveal>
+              <a href="${href}" rel="nofollow noopener" aria-label="${item.title}">
+                <div class="game-visual" style="background-image: url('${item.image}');">
+                  <span class="g-badge">${item.badge}</span>
+                </div>
+              </a>
+              <div class="game-body">
+                <h3>${item.title}</h3>
+                <p>${item.desc}</p>
+                <a class="link" href="${href}" rel="nofollow noopener">Vào sảnh ngay <span>→</span></a>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      // 11. Render Grid Lý Do Lựa Chọn (Section 4)
+      const reasonGrid = document.getElementById("reasonGrid");
+      if (reasonGrid) {
+        reasonGrid.innerHTML = SITE_CONFIG.reasons.map(item => `
+          <article class="reason" data-reveal>
+            <div class="ico" aria-hidden="true">${item.icon}</div>
+            <h3>${item.title}</h3>
+            <p>${item.desc}</p>
+          </article>
+        `).join("");
+      }
+
+      // 12. Render Grid Đánh Giá Người Chơi (Section 5)
+      const reviewGrid = document.getElementById("reviewGrid");
+      if (reviewGrid) {
+        reviewGrid.innerHTML = SITE_CONFIG.reviews.map(item => `
+          <article class="review" data-reveal>
+            <div class="stars" aria-label="Đánh giá 5 sao">★★★★★</div>
+            <p>“${item.quote}”</p>
+            <div class="person">
+              <div class="avatar" aria-hidden="true">${item.avatar}</div>
+              <div>
+                <strong>${item.name}</strong>
+                <span>${item.role}</span>
+              </div>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      // 13. Kích hoạt hiệu ứng cuộn mượt (IntersectionObserver)
+      const revealEls = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => observer.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add("is-visible"));
+      }
+    });
+  </script>
+</body>
+</html>
